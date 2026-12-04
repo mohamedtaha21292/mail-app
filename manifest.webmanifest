@@ -1,8 +1,8 @@
 {
- "name": "بريد المستشفى",
- "short_name": "بريد المستشفى",
+ "name": "Outlook",
+ "short_name": "Outlook",
  "description": "فتح بريد مستشفى العربي (Outlook) بضغطة واحدة",
- "id": "./?app=1",
+ "id": "./?app=2",
  "start_url": "./?app=1",
  "scope": "./",
  "display": "standalone",
